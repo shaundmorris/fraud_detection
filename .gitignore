@@ -1,0 +1,22 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+.env
+*.pkl
+
+# Streamlit
+.streamlit/
+
+# Data files
+data/*.csv
+*.zip
+
+# Notebooks
+.ipynb_checkpoints/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+.idea/

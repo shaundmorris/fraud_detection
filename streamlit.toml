@@ -1,0 +1,10 @@
+#Turnoff telemetry; bind to 0.0.0.0
+[server]
+headless = true
+address = "0.0.0.0"
+port = 8501
+enableXsrfProtection = true
+enableCORS = false  # put behind a WAF/ALB that handles CORS
+
+[browser]
+gatherUsageStats = false
